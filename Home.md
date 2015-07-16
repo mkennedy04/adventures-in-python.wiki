@@ -1,4 +1,4 @@
 Welcome to the adventures-in-python wiki!
 
-[History]
+[History](.\history)
 
